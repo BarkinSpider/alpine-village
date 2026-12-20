@@ -1,0 +1,19 @@
+# Idyllic Alpine Village — 3D
+
+Procedural Three.js alpine valley: waterfall, river, chalets, dynamic weather and day/night cycle.
+
+**[▶ Play online](https://barkinspider.github.io/alpine-village/index.html)**
+
+Part of the [Chateau Lake game collection](http://oracle.inetd.com/GAMES/) — coded by Qwen4 on a home PC using Basalt and Strata.
+
+## Run
+
+Open `index.html` in any browser, or serve the folder:
+
+```
+python3 -m http.server 8080
+```
+
+## Deploy
+
+Copy `index.html` to any web server subfolder, or enable GitHub Pages on this repo to serve it directly.
